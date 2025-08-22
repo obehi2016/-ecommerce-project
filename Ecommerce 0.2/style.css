@@ -448,7 +448,9 @@ ul li a:hover{
 }
 
 @media(max-width: 768px) { 
-
+    header{
+        display: none;
+    }
     ul li a{
         flex-direction: column;
     }
